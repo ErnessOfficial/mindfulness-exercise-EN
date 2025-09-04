@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ejercicio Guiado de Mindfulness</title>
+    <title>Mindfulness Guided Exercise</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
     <style>
@@ -79,14 +79,14 @@
 <body>
     <div class="container">
         <img src="logo.png" alt="Logo" style="width: 100%; max-width: 400px; margin: 0 auto 2rem; display: block;">
-        <h1 class="text-3xl font-bold text-gray-800 mb-6">Ejercicio Guiado de Mindfulness</h1>
-        <p class="text-gray-600 mb-8">Busca un lugar tranquilo y regalate un momento. Haz clic en el botón para escuchar y comenzar el ejercicio - Duracion: 2min 30 seg.</p>
+        <h1 class="text-3xl font-bold text-gray-800 mb-6">Guided Mindfulness Exercise</h1>
+        <p class="text-gray-600 mb-8">Find a quiet spot and give yourself a moment. Click the button to listen and begin the exercise – Approx Duration: 3 minutes.</p>
         <button id="playButton" class="button-primary">
-            <span id="buttonText">Reproducir</span>
+            <span id="buttonText">Play</span>
             <div id="loadingSpinner" class="loading-spinner hidden"></div>
         </button>
         <div id="messageBox" class="message-box hidden"></div>
-        <a href="https://www.entrepalabrasurgentes.com" class="button-primary" style="margin-top: 2rem; text-decoration: none; display: inline-block;">Volver a la Lista de Contenidos</a>
+        <a href="https://www.entrepalabrasurgentes.com" class="button-primary" style="margin-top: 2rem; text-decoration: none; display: inline-block;">Back to Content List</a>
     </div>
 
     <script type="module">
@@ -194,23 +194,31 @@
             messageBox.classList.add('hidden');
 
             const scriptTextPart1 = `
-                Hola. Antes de empezar, te recomiendo usar auriculares para que la experiencia sea mejor.
-
-                Te invito a encontrar un espacio tranquilo y una postura cómoda. Puedes sentarte en una silla con la espalda recta y los pies en el suelo, o acostarte si lo prefieres. Pon tus manos de forma simétrica sobre tu regazo o tu abdomen.
-
-                Si te sientes cómodo, puedes cerrar los ojos suavemente... Si no, simplemente mantén una mirada relajada y desenfocada.
-
-                Puedes pausar este audio mientras te preparas, y reanudarlo cuando quieras empezar...
-
-                Ya está todo listo para regalarte un valioso minuto... Este minuto comenzará ahora.
+                Welcome. Find a comfortable position, either sitting or lying down. Gently close your eyes or soften your gaze downwards.
+            
+                There's nothing you need to do right now, and nowhere you need to be. Just allow yourself to settle in for these next few moments.
+            
+                Begin by bringing your attention to your body. Notice the points of contact between your body and the surface beneath you. Feel the weight of your body as you rest here. Just for a moment, let go of any tension you might be holding.
+            
+                Now, gently bring your awareness to your feet. Notice the feeling of your feet inside your shoes or on the floor. Pay attention to any sensations there—warmth, coolness, or pressure.
+            
+                Slowly, move your awareness up through your legs, noticing your knees, your thighs, and your hips. Just observe what you feel without trying to change it.
+            
+                Move your attention to your torso. Feel your back against the chair or the floor. Notice your shoulders and your arms, all the way down to your hands. Allow your hands to be soft and relaxed.
             `;
 
             const scriptTextPart2 = `
-                Y ahora, con suavidad, abre los ojos y toma un momento para notar cómo te sientes. Observa si hay algún cambio en tu cuerpo, en tu estado de ánimo o en tu claridad mental. No hay una forma correcta o incorrecta de sentirte. Simplemente observa tu experiencia.
-
-                Este ejercicio, aunque breve, es una introducción poderosa al mindfulness. Puedes repetirlo en cualquier momento y lugar que necesites un descanso mental.
-
-                La práctica regular, incluso en periodos tan cortos, es la clave para obtener todos sus beneficios. Te invito a hacer este ejercicio tan a menudo como puedas.
+                Now, gently bring your awareness to your breath. Feel the natural, effortless rhythm of your breathing. Notice the cool air as you breathe in through your nose, and the warm air as you breathe out. Follow the subtle rise and fall of your chest or your belly with each breath. You don't need to control your breath in any way; just watch it, like you would watch the waves on the sea.
+            
+                As you focus on your breath, your mind might wander. That’s perfectly normal. When you notice your thoughts, gently acknowledge them and then, without judgement, guide your attention back to your breath. Your breath is an anchor to the present moment.
+            
+                Now, let your awareness expand to the sounds around you. Listen to the sounds in the room, and then the sounds further away. Just notice them as they are, without assigning a story to them.
+            
+                Take one more deep, slow breath in, and a long, gentle breath out.
+            
+                And now, slowly, when you're ready, bring your awareness back to the room. Wiggle your fingers and your toes. Gently stretch. And when you feel ready, softly open your eyes.
+            
+                Thank you for taking this time for yourself.
             `;
 
             try {
